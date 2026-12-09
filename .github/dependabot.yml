@@ -5,8 +5,8 @@ updates:
   - package-ecosystem: "gomod"
     directory: "/"
     schedule:
-      interval: "daily"
-      time: "06:00"
+      interval: "cron"
+      cronjob: "0 6 * * *"
       timezone: "Europe/Paris"
     open-pull-requests-limit: 10
     labels:
@@ -22,8 +22,8 @@ updates:
   - package-ecosystem: "docker"
     directory: "/"
     schedule:
-      interval: "daily"
-      time: "06:15"
+      interval: "cron"
+      cronjob: "0 6 * * *"
       timezone: "Europe/Paris"
     open-pull-requests-limit: 5
     labels:
@@ -34,8 +34,8 @@ updates:
   - package-ecosystem: "github-actions"
     directory: "/"
     schedule:
-      interval: "daily"
-      time: "06:30"
+      interval: "cron"
+      cronjob: "0 6 * * *"
       timezone: "Europe/Paris"
     open-pull-requests-limit: 5
     labels:

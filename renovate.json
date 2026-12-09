@@ -56,6 +56,7 @@
   ],
   "dependencyDashboard": { "enabled": true },
   "timezone": "Europe/Paris",
+  "schedule": ["at any time"],
   "automerge": false,
   "labels": ["dependencies", "renovate"],
   "prConcurrentLimit": 0,
