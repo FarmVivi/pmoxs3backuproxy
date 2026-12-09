@@ -1,5 +1,6 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": ["abandonments:recommended", ":configMigration"],
   "enabledManagers": ["custom.regex"],
   "customManagers": [
     {
@@ -53,9 +54,13 @@
       ]
     }
   ],
-  "dependencyDashboard": true,
+  "dependencyDashboard": { "enabled": true },
+  "timezone": "Europe/Paris",
+  "automerge": false,
   "labels": ["dependencies", "renovate"],
-  "prConcurrentLimit": 3,
-  "prHourlyLimit": 1,
-  "rangeStrategy": "pin"
+  "prConcurrentLimit": 0,
+  "prHourlyLimit": 0,
+  "rangeStrategy": "pin",
+  "branchConcurrentLimit": 0,
+  "vulnerabilityAlerts": { "labels": ["dependencies", "security"] }
 }
